@@ -14,6 +14,10 @@ SharedFields:
   Value: |
     {B8BC40A8-1560-42C6-AA05-911C9C140AFE}
     {E12F263A-9366-4399-9DDF-EB8F1B7AB3B2}
+- ID: "9135200a-5626-4dd8-ab9d-d665b8c11748"
+  Hint: __Never publish
+  Type: checkbox
+  Value: 1
 Languages:
 - Language: da
   Fields:
